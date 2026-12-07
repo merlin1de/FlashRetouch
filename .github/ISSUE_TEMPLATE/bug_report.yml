@@ -8,7 +8,7 @@ body:
         Thanks for taking the time. Write in **English or German**, whichever suits you.
 
         The questions below are the ones that decide whether a bug can be reproduced.
-        If you don't know an answer, leave it — a report with gaps still beats no report.
+        If you don't know an answer, leave it - a report with gaps still beats no report.
 
   - type: textarea
     id: what-happened
@@ -47,7 +47,7 @@ body:
     id: license
     attributes:
       label: License
-      description: The **Über…** window shows whether one is activated. Without one, exports carry a watermark — that part is intended.
+      description: The **Über…** window shows whether one is activated. Without one, exports carry a watermark - that part is intended.
       options:
         - Activated
         - Not activated
@@ -105,7 +105,7 @@ body:
     attributes:
       label: The picture
       description: |
-        A retouching bug is hard to judge without seeing it — drop the image straight
+        A retouching bug is hard to judge without seeing it - drop the image straight
         into this field. A crop around the spot works as well as the whole frame, and
         a before/after pair is the most useful of all.
 
@@ -119,7 +119,7 @@ body:
       description: |
         Error message wording, if there was one. There's a log at
         `%AppData%\FlashRetouch\app.log`; the last lines around the time it happened
-        are usually enough — please skim them first, they contain your folder and
+        are usually enough - please skim them first, they contain your folder and
         file names.
 
   - type: checkboxes
@@ -131,5 +131,5 @@ body:
           required: false
         - label: I searched the existing issues
           required: false
-        - label: If a photo is attached — I hold all rights to publish it
+        - label: If a photo is attached - I hold all rights to publish it
           required: false
