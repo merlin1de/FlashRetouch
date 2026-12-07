@@ -16,8 +16,11 @@ English · [Deutsch](README.de.md)
 Use [Issues](../../issues) — bug report, feature request, or a blank issue if
 neither fits. English or German, whichever suits you.
 
-FlashRetouch is in **alpha**. Builds expire 30 days after they were made; the
-about window shows the date and can fetch the next one.
+FlashRetouch is in **beta**. Without a license, a build expires 30 days after
+it was made; the about window (**Über…**) shows the date and can fetch the next
+one. With an activated license the build keeps running — FlashView Pro and
+Studio include FlashRetouch, the same key works. Without a license, exports
+carry a watermark; that is intended, not a bug.
 
 ## Pictures help
 

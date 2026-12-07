@@ -16,7 +16,7 @@ body:
       label: What happened
       description: And what did you expect instead?
       placeholder: |
-        Set "D&B Gesicht" to 2 on a studio portrait. A dark spot appeared on the cheek
+        Set "Dodge & Burn, Gesicht" to 2 on a studio portrait. A dark spot appeared on the cheek
         that isn't in the original.
         Expected: the cheekbone lifted, nothing added.
     validations:
@@ -30,7 +30,7 @@ body:
       placeholder: |
         1. Open a 30 MP portrait
         2. Wait for the analysis
-        3. Drag "D&B Gesicht" to 2
+        3. Drag "Dodge & Burn, Gesicht" to 2
     validations:
       required: true
 
@@ -39,9 +39,21 @@ body:
     attributes:
       label: FlashRetouch version
       description: The **Über…** button in the toolbar shows it, top line.
-      placeholder: "0.1.2"
+      placeholder: "0.2.2"
     validations:
       required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      description: The **Über…** window shows whether one is activated. Without one, exports carry a watermark — that part is intended.
+      options:
+        - Activated
+        - Not activated
+        - Don't know
+    validations:
+      required: false
 
   - type: input
     id: windows

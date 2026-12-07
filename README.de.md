@@ -17,8 +17,11 @@ kein Upload.
 Über [Issues](../../issues) — Fehlerbericht, Wunsch, oder ein leeres Issue, wenn
 beides nicht passt. Deutsch oder Englisch, wie es dir lieber ist.
 
-FlashRetouch ist im **Alpha-Stadium**. Stände laufen 30 Tage nach ihrem Bau ab;
-der Über-Dialog zeigt das Datum und holt den nächsten.
+FlashRetouch ist in der **Beta**. Ohne Lizenz läuft ein Stand 30 Tage nach
+seinem Bau ab; der Über-Dialog zeigt das Datum und holt den nächsten. Mit
+aktivierter Lizenz läuft er weiter — FlashView Pro und Studio enthalten
+FlashRetouch, derselbe Schlüssel gilt. Ohne Lizenz tragen Exporte ein
+Wasserzeichen; das ist so gewollt und kein Fehler.
 
 ## Bilder helfen
 
